@@ -1,0 +1,5 @@
+pandas = for csv\tsv loading, cleaning.
+numpy = arrays and numerical operations.
+matplotlib = plots for EDA.
+seaborn = plots for EDA.
+jupyter to run .ipynb notebooks 
