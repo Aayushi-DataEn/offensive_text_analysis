@@ -6,15 +6,17 @@ This repo contains **raw data**, **EDA notebooks**, and **cleaning/preprocessing
 ---
 
 ## Project Structure
+.
 ├── data/
 │   ├── raw/            
-│   └── cleaned/        
-├── notebooks/
+│   └── cleaned/ 
+preprocessing
+ ├── notebooks/
 │   ├── task1.ipynb
 │   └── task2_eda.ipynb
-├── requirements.txt
-├── .gitignore
-└── README.md 
+ ├── requirements.txt
+ ├── .gitignore
+ └── README.md 
 
 > If the filenames differ, update paths in notebooks/scripts accordingly.
 
@@ -60,7 +62,7 @@ This repo contains **raw data**, **EDA notebooks**, and **cleaning/preprocessing
 - Format: CSV/TSV with text and label columns (e.g., text, label)
 - Location: data/raw/
 - **Note**: Raw files are included for transparency and to make the project reproducible.
-⚠ **Disclaimer**: Datasets for offensive language research can contain harmful or sensitive content. Handle and share responsibly.
+- **Disclaimer**: Datasets for offensive language research can contain harmful or sensitive content. Handle and share responsibly.
 
 ## Results (placeholder)
 - Cleaned data saved to data/cleaned/
